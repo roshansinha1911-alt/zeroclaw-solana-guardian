@@ -1,0 +1,7 @@
+[guardian]
+rpc_url = "https://api.mainnet-beta.solana.com"
+max_invoice_amount_usdc = 1000
+invoice_ttl_seconds = 900
+custody_tier = "T1"
+hold_private_keys = false
+refund_requires_human_approval = true
